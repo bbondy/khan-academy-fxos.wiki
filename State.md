@@ -5,6 +5,11 @@
              rootTopicTreeNode,
              navStack: [],
          },
+         user: {
+            loggedIn: false,
+            startedEntities: [],
+            completedEntities: [],
+         },
          tempStore: {
              video: {
                  showOfflineImage: false,
