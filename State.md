@@ -1,8 +1,10 @@
      {
          options,
          navInfo: {
-             topicTreeNode,
-             rootTopicTreeNode,
+             topicTreeNode, // Pointer to a child of rootTopicTreeNode
+             rootTopicTreeNode: {
+                 // ...Entire topic tree...
+             },
              navStack: [],
          },
          user: {
